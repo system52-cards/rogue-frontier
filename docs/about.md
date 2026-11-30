@@ -2,6 +2,12 @@
 
 Rogue Frontier is the first game built using System 52, a card-based RPG engine I've been thinking about for over a decade and actively tinkering with since 2020.
 
+## Contact
+
+- Chat on [Discord](https://discord.gg/rA6JeG55Kr)
+- Follow [u/System-52](https://www.reddit.com/user/System-52) on Reddit
+- Questions and feedback: [questions@system52.cards](mailto:questions@system52.cards)
+
 ## Playtesters
 
 Rogue Frontier would not exist without Neal O'Connor, Carlos Conti, and Jesse Grant, who have playtested it with me for more than two years. Jesse, thank you for the rules lawyering. Carlos, thank you for the creative use of neckwear. Neal, thank you for not being as much trouble as Jesse and Carlos.
@@ -16,13 +22,13 @@ All text in this game is licensed under [Creative Commons Attribution 4.0 (CC BY
 
 I'm giving the game away for free because the enjoyment people get from playing it, and the feedback they give me about it, is worth more to me than the money they might pay for the experience. I also do not want lack of funds to be something that stops anyone from playing the game.
 
-I'm accepting [donations](https://system52.cards/1.0/donate) for those who want to offer their thanks financially. All donations go directly to [Tinnitus Quest](https://www.tinnitusquest.com/), a non-profit funding research to find a cure for tinnitus, a condition that can be debilitating for some sufferers.
+I'm accepting [donations](https://www.every.org/tinnitusquest/f/system-52-for-tinnitus) for those who want to offer their thanks financially. All donations go directly to [Tinnitus Quest](https://www.tinnitusquest.com/), a non-profit funding research to find a cure for tinnitus, a condition that can be debilitating for some sufferers.
 
 ## Artwork
 
 I used [Midjourney](https://www.midjourney.com/) (AI) to generate all the images because I wanted the site to be visually interesting but, since the project is not for profit, I had no funds to pay artists. 
 
-I would love to replace these images with art made by humans. If you are an artist and want to contribute a piece to replace any AI-generated image please ping me in the [Discord](https://system52.cards/1.0/discord).
+I would love to replace these images with art made by humans. If you are an artist and want to contribute a piece to replace any AI-generated image please ping me in the [Discord](https://discord.gg/rA6JeG55Kr).
 
 By submitting artwork you agree to license it under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) so it can ship with the rest of the game. You keep ownership of your work and will be credited wherever it appears.
 
