@@ -32,3 +32,7 @@ Rogue Frontier is powered by [![System 52](assets/images/system-52-wordmark-inli
 **[Playing the Game](playing-the-game.md)** — Learn how to play the game as a player
 
 **[Running the Game](running-the-game.md)** — Run the game as a game master
+
+!!! tip "Or jump right in"
+
+    [Rendezvous at Kalagra](https://rogue-frontier.itch.io/rendezvous-at-kalagra){target="_blank"} is a free one-shot adventure PDF that teaches the rules as you play.
