@@ -521,7 +521,7 @@ The Advantage starts at a baseline:
 - Fleeting
 - Usable only by the Character whose Challenge it was. 
 
-The Player then gets Advantage Upgrade Points to spend improving it. The number of Advantage Upgrade Points is determined by the Challenge Rating of the Challenge. The harder the Challenge, the more impressive the Advantage will be.
+The Player then gets Advantage Upgrade Points to spend improving it. The number of Advantage Upgrade Points is determined by the number of cards drawn. The harder the Challenge, the more impressive the Advantage will be.
 
 !!! note "Group Challenge Critical Successes"
 	In a Group Challenge, the baseline Advantage may be used by either (but not both) of the Characters involved in the Challenge. 
@@ -564,7 +564,7 @@ A Critical Success on an Advantage Challenge does not grant a separate Advantage
 
 	Carlos draws his 9 cards and finds the 3 of ♦ Diamonds and the 3 of ♠ Spades. Two Hits would already be a Full Success and remove the Condition entirely; two Hits with matching values are a Critical Success. Graxo does not just remove the Condition. He also gets an Advantage due to the Critical Success. 
 
-	The Advantage starts at the baseline: Rating 1, Fleeting, usable only by Graxo. The Challenge Rating of Challenging (draw 9) means Carlos has 1 Advantage Upgrade Point he can use to improve it. Carlos decides he'll spend it to take the Advantage from Fleeting to One-Shot so it can be used when needed. In the fiction, Graxo found a way to safely overdrive the Cannon using a one-time power flux injector, but he's the only one he'll trust to use it (since he did not upgrade the Advantage to be usable by another Character). The result is "Override Injector": Rating 1, One-Shot, usable only by Graxo. The next time he fires the Cannon he'll have the option of drawing one extra card for the Challenge.
+	The Advantage starts at the baseline: Rating 1, Fleeting, usable only by Graxo. Drawing 9 cards means Carlos has 1 Advantage Upgrade Point he can use to improve it. Carlos decides he'll spend it to take the Advantage from Fleeting to One-Shot so it can be used when needed. In the fiction, Graxo found a way to safely overdrive the Cannon using a one-time power flux injector, but he's the only one he'll trust to use it (since he did not upgrade the Advantage to be usable by another Character). The result is "Override Injector": Rating 1, One-Shot, usable only by Graxo. The next time he fires the Cannon he'll have the option of drawing one extra card for the Challenge.
 
 
 

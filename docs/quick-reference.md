@@ -204,7 +204,7 @@ One-Shot and Persistent Advantages expire at GM discretion, guided by the fictio
 
 A Critical Success grants the baseline Advantage (in a Group Challenge, held by either contributing Character, not both).
 
-The Challenge Rating sets the Upgrade Points. Each point buys one improvement from the table above:
+The number of cards drawn sets the Upgrade Points. Each point buys one improvement from the table above:
 
 | Challenge Rating | Upgrade Points |
 | --- | :-: |
