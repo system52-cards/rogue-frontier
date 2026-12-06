@@ -5,7 +5,7 @@ Rogue Frontier is built around one Core Mechanic which is described here. There 
 The Core Mechanic uses a deck of standard playing cards as its resolution mechanism and relies on the four suits (♠ Spades, ♥ Hearts, ♣ Clubs and ♦ Diamonds) to add variety and depth. 
 
 !!! info "System 52"
-	Rogue Frontier is based on ![System 52](assets/images/system-52-wordmark-inline.svg){ .inline-logo width="110" }, an open RPG engine you can use to build your own games. Learn more by exploring the [System Reference Document](https://system52.cards/1.0/).
+	Rogue Frontier is based on ![System 52](assets/images/system-52-wordmark-inline.svg){ .inline-logo width="110" }, an open RPG engine you can use to build your own games. Learn more by exploring the [System Reference Document](https://system52.cards/1.1/).
 
 ## Core Mechanic Overview
 
@@ -171,7 +171,7 @@ The value of the Miss card determines the impact of the Consequence. Lower value
 !!! note "Player Agency and Consequences"
 	The Player always gets to select which cards to use as a Miss. By choosing the card, the player is defining the domain of the Consequence (via the card suit) and the impact of the Consequence (via the card value). This means Players have agency to guide the GM towards (or away) from certain classes of Consequences.
 #### XP
-Rogue Frontier, like the [System 52](https://system52.cards/1.0/) engine it's based on, models Characters growing from failure. One XP is awarded for each Capability that was a Miss in the Challenge. Fail a physical ♣ Clubs Challenge, gain a ♣ Clubs XP. That XP can be used to improve Characters or Ships, which means failure is how you "level up." How exactly XP is awarded is different for each different type of Challenge detailed in [Playing the Game](playing-the-game.md).
+Rogue Frontier, like the [System 52](https://system52.cards/1.1/) engine it's based on, models Characters growing from failure. One XP is awarded for each Capability that was a Miss in the Challenge. Fail a physical ♣ Clubs Challenge, gain a ♣ Clubs XP. That XP can be used to improve Characters or Ships, which means failure is how you "level up." How exactly XP is awarded is different for each different type of Challenge detailed in [Playing the Game](playing-the-game.md).
 #### Adversity Points
 Similar to XP, Adversity Points are awarded for each Capability that was a Miss in the Challenge. Characters and Ships have Adversity Tracks that become full when they hit five Adversity Points. Once an Adversity Track is full you cannot add any more Adversity Points to it. Adversity Points are spent to trigger special abilities for Characters and Ships.
 

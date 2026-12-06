@@ -1,6 +1,6 @@
 # Advancement
 
-In Rogue Frontier (and the [System 52](https://system52.cards/1.0/) engine that underlies it), Characters grow through adversity. Interesting stories are normally ones where the characters struggle, grow and overcome, and Character advancement in Rogue Frontier models this. It encourages Players to let their Characters fail every once in a while so that they can gain advancements.
+In Rogue Frontier (and the [System 52](https://system52.cards/1.1/) engine that underlies it), Characters grow through adversity. Interesting stories are normally ones where the characters struggle, grow and overcome, and Character advancement in Rogue Frontier models this. It encourages Players to let their Characters fail every once in a while so that they can gain advancements.
 
 The GM will award the following resources throughout the game:
 

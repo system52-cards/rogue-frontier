@@ -6,7 +6,7 @@ Rogue Frontier is a cinematic sci-fi RPG about a small crew and their ship survi
 
 ## How It Works
 
-Rogue Frontier is powered by [![System 52](assets/images/system-52-wordmark-inline.svg){ .inline-logo width="110" }](https://system52.cards/1.0/).
+Rogue Frontier is powered by [![System 52](assets/images/system-52-wordmark-inline.svg){ .inline-logo width="110" }](https://system52.cards/1.1/).
 
 **Draw, don't roll.** Resolve every challenge with a standard deck of playing cards.
 
