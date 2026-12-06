@@ -2,7 +2,7 @@
 
 Each crew starts with a Ship. It's their means of travel and for many crew, also their home. During the first session, the GM and the Players should describe how the crew got their Ship. The GM can decide whether the Ship comes with any caveats. For example, the Characters may have stolen the Ship and the rightful owner is on the hunt for them. Or perhaps they took out a loan and need to pay it back by gaining Loot. The GM can also decide the Characters own the Ship with no strings attached. It's up to the GM and the backstory of the crew.
 
-The Ship is a shared resource for the crew. It has its own [Ship Sheet](https://docs.google.com/spreadsheets/d/1k8KlhKZt_u4vRkoJlK2iIIUQDEaJvc7lufRf-dvV3xs) with attributes that come into play during [Ship Challenges](playing-the-game.md#ship-challenges). The Ship can also be advanced using XP and Loot, as described in [Advancement](advancement.md#upgrading-your-ship).
+The Ship is a shared resource for the crew. It has its own [Ship Sheet](https://docs.google.com/spreadsheets/d/1k8KlhKZt_u4vRkoJlK2iIIUQDEaJvc7lufRf-dvV3xs/edit?gid=1502040053#gid=1502040053) with attributes that come into play during [Ship Challenges](playing-the-game.md#ship-challenges). The Ship can also be advanced using XP and Loot, as described in [Advancement](advancement.md#upgrading-your-ship).
 
 ## Ship Capabilities and Components
 
@@ -85,7 +85,7 @@ A Ship Component also has a Fit Rating, which defines how much of a Ship's resou
 
 Narratively, a Capability Fit Maximum represents the space, energy, and computing resources a Ship devotes to each of its four subsystems: defense, engine, offense and crew. Ships are designed by their manufacturers to serve different purposes. Some are designed to support a lot of offensive weapons whereas others are designed to have very fast engines.
 
-To represent this in the game, a Ship has a Capability Fit Maximum for each suit. It defines the total Fit Rating of Components the Ship can install in that suit. Add up all the Component Fit Ratings for a suit and the total can never exceed that suit's Capability Fit Maximum. Fortunately, you don't need to do this math; the [Ship Sheet](https://docs.google.com/spreadsheets/d/1k8KlhKZt_u4vRkoJlK2iIIUQDEaJvc7lufRf-dvV3xs) will do it for you.
+To represent this in the game, a Ship has a Capability Fit Maximum for each suit. It defines the total Fit Rating of Components the Ship can install in that suit. Add up all the Component Fit Ratings for a suit and the total can never exceed that suit's Capability Fit Maximum. Fortunately, you don't need to do this math; the [Ship Sheet](https://docs.google.com/spreadsheets/d/1k8KlhKZt_u4vRkoJlK2iIIUQDEaJvc7lufRf-dvV3xs/edit?gid=1502040053#gid=1502040053) will do it for you.
 
 ## Max Component Size
 

@@ -26,7 +26,7 @@ The Players and the GM should also come up with the story for how the Characters
 
 The crew will generally start with just one Ship, but that doesn't stop them from collecting more. Since Ships are specialized, it might make sense for the crew to have two or more Ships used for different purposes. Perhaps they take their fighter out when they are expecting a fight but use their cargo hauler when navigating safer Sectors.
 
-Each Ship will have its own [Ship Sheet](https://docs.google.com/spreadsheets/d/1k8KlhKZt_u4vRkoJlK2iIIUQDEaJvc7lufRf-dvV3xs). Just create a copy of the tab for their first Ship and modify it to represent the stats of the new Ship.
+Each Ship will have its own [Ship Sheet](https://docs.google.com/spreadsheets/d/1k8KlhKZt_u4vRkoJlK2iIIUQDEaJvc7lufRf-dvV3xs/edit?gid=1502040053#gid=1502040053). Just create a copy of the tab for their first Ship and modify it to represent the stats of the new Ship.
 
 XP and Adversity Points for one Ship do not apply to any other Ships, just like how Characters cannot use each other's XP and Adversity Points.
 
@@ -144,7 +144,7 @@ On a Ship, the GM can pick any Component on the Ship that has a suit that matche
 Multiple Conditions on the same Character Capability or Ship Component stack. So if a Character has two 1 point ♥ Hearts Conditions, their ♥ Hearts Capability will be reduced by 2.
 
 !!! note "Sheet Calculation"
-	The [Character Sheet](https://docs.google.com/spreadsheets/d/1k8KlhKZt_u4vRkoJlK2iIIUQDEaJvc7lufRf-dvV3xs) and [Ship Sheet](https://docs.google.com/spreadsheets/d/1k8KlhKZt_u4vRkoJlK2iIIUQDEaJvc7lufRf-dvV3xs) will automatically sum all Condition Ratings together and subtract that sum from the Capability Rating on the sheet. The "Current Rating" cells show the Rating as it stands after all Conditions have been applied.
+	The [Character Sheet](https://docs.google.com/spreadsheets/d/1k8KlhKZt_u4vRkoJlK2iIIUQDEaJvc7lufRf-dvV3xs) and [Ship Sheet](https://docs.google.com/spreadsheets/d/1k8KlhKZt_u4vRkoJlK2iIIUQDEaJvc7lufRf-dvV3xs/edit?gid=1502040053#gid=1502040053) will automatically sum all Condition Ratings together and subtract that sum from the Capability Rating on the sheet. The "Current Rating" cells show the Rating as it stands after all Conditions have been applied.
 
 #### Advancing an Existing Condition
 
