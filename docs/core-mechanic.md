@@ -5,7 +5,7 @@ Rogue Frontier is built around one Core Mechanic which is described here. There 
 The Core Mechanic uses a deck of standard playing cards as its resolution mechanism and relies on the four suits (♠ Spades, ♥ Hearts, ♣ Clubs and ♦ Diamonds) to add variety and depth. 
 
 !!! info "System 52"
-	Rogue Frontier is based on ![System 52](assets/images/system-52-wordmark-inline.svg){ .inline-logo width="110" }, an open RPG engine you can use to build your own games. Learn more by exploring the [System Reference Document](https://system52.cards/1.1/).
+	Rogue Frontier is based on [![System 52](assets/images/system-52-wordmark-inline.svg){ .inline-logo width="110" }](https://system52.cards/1.1/), an open RPG engine you can use to build your own games. Learn more by exploring the [System Reference Document](https://system52.cards/1.1/).
 
 ## Core Mechanic Overview
 
