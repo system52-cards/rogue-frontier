@@ -26,7 +26,7 @@ I'm accepting [donations](https://www.every.org/tinnitusquest/f/system-52-for-ti
 
 ## Artwork
 
-I used [Midjourney](https://www.midjourney.com/) (AI) to generate all the images because I wanted the site to be visually interesting but, since the project is not for profit, I had no funds to pay artists. 
+I used [Midjourney](https://www.midjourney.com/) and [Codex](https://openai.com/codex/) (AI) to generate all the images because I wanted the site to be visually interesting but, since the project is not for profit, I had no funds to pay artists. 
 
 I would love to replace these images with art made by humans. If you are an artist and want to contribute a piece to replace any AI-generated image please ping me in the [Discord](https://discord.gg/rA6JeG55Kr).
 
