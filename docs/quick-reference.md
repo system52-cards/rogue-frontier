@@ -7,6 +7,8 @@
 3. Player draws the cards and selects exactly two, one per Capability.
 4. GM resolves the Outcome.
 
+After the Challenge, return all drawn cards to the deck and shuffle it.
+
 **Hit:** same suit as the Capability, value ≤ its Rating. Anything else selected is a **Miss**.
 
 | Outcome | Cards | Result |

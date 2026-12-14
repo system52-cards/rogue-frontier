@@ -98,7 +98,7 @@ The Challenge Rating determines the number of cards the Player draws in the Chal
 
 ### Step Three: Draw Cards
 
-The Player draws the number of cards dictated by the Challenge Rating. From these cards, the Player must choose exactly two cards, one for each Capability involved in the Challenge.
+The Player draws the number of cards dictated by the Challenge Rating. From these cards, the Player must choose exactly two cards, one for each Capability involved in the Challenge. After the Challenge, return all drawn cards to the deck and shuffle it.
 
 These selected cards can either be a **Hit** or a **Miss**.
 
