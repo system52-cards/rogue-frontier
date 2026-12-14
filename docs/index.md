@@ -1,8 +1,8 @@
 # ROGUE FRONTIER
 
-Rogue Frontier is a cinematic sci-fi RPG about a small crew and their ship surviving and thriving at the edges of a wild and dangerous galaxy. Players will improvise heists, negotiate with warlords, fight space fascists, explore forgotten ruins, and rely on each other to brave the perilous frontier.
-
 ![A pair of spaceships in an asteroid field](assets/images/intro.png)
+
+Rogue Frontier is a cinematic sci-fi RPG about a small crew and their ship surviving and thriving at the edges of a wild and dangerous galaxy. Players will improvise heists, negotiate with warlords, fight space fascists, explore forgotten ruins, and rely on each other to brave the perilous frontier.
 
 ## How It Works
 
